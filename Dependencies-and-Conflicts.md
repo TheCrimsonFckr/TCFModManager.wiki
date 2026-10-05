@@ -8,6 +8,6 @@ Each lists every mod involved with the folder it's in, and a button to open it. 
 
 **Dependencies** resolves the dependency tree of every installed mod that declares one, and reports each dependency's state against what's actually on disk.
 
-That includes **version conflicts** - where two installed mods want incompatible versions of the same dependency - which is the failure mode that usually shows up as an unexplained crash on load rather than an error message. Dependencies you've disabled are called out as disabled rather than missing.
+That includes **version conflicts** - where two installed mods want incompatible versions of the same dependency - which is the failure mode that usually shows up as an unexplained crash on load rather than an error message. Dependencies you've disabled are called out as disabled rather than missing. A dependency installed at a newer version than the mod needing it allows is called out as **too new** rather than installed, and the summary counts them.
 
 Anything missing can be installed straight from the list.
