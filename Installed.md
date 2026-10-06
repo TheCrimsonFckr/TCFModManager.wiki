@@ -32,11 +32,13 @@ A mod with an update shows an **Update** button on its card and its List row - o
 
 Sort by name, author, group or install date - **Last installed (newest)** puts what you've just installed at the top. To see only those, tick **Installed in the last 7 days** under **Show only**. Every filter and sort applies to all three views.
 
-Search sits in the row above the list. Everything else is in the **Filters and view options** panel down the left - update status, enabled or disabled, the **Show only** tick boxes, category, group, sort, how the groups are ordered (Groups view) and page size (Cards view), with **Save as default** and **Clear filters**. Each is a section you open like a group. The button says how many filters are narrowing the list, and the panel's X or the button again closes it. On a wide window the panel takes its own column and the mods move over; on a narrow one it lies over them and a click elsewhere closes it.
+Search sits in the row above the list. Everything else is in the **Filters and view options** panel down the left - update status, enabled or disabled, the **Show only** tick boxes, category, group, sort, how the groups are ordered (Groups view) and page size (Cards view), with **Save as default** and **Clear filters**. Each is a section you open like a group, and all start closed. **Clear filters** puts everything back to the app's own settings, even when you've saved defaults for the page; **Restore my defaults** puts back what you saved. The button says how many filters are narrowing the list, and the panel's X or the button again closes it. On a wide window the panel takes its own column and the mods move over; on a narrow one it lies over them and a click elsewhere closes it.
 
 Every filter narrowing the list also shows as a pill above the mods - "Update status: Updates available", "Show only: Has conflicts". A pill's X drops just that filter.
 
 Disabled mods carry a red **DISABLED** tag, in every view.
+
+A mod's author is a link to their page, and the right-click menu has **More by** and **Follow** for them - see [Browse](Browse#authors).
 
 > [!NOTE]
 > Groups are yours to organise however you like - SPT never sees them. They do matter for one thing: disabling a whole group at once.
