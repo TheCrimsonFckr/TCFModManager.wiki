@@ -1,9 +1,12 @@
-The install queue. Items process one at a time; each resolves its dependencies and queues those alongside it.
+The install queue. Up to three items download at once while the ones already downloaded install one at a time, in the order they were queued; each resolves its dependencies and queues those alongside it. A download that breaks off is tried again twice, carrying on from where it stopped when the server allows it.
+
+While anything is downloading or installing, a bar along the bottom of the window says what and how far the whole queue has got; click it to come here. It goes a few seconds after the queue finishes.
 
 - Live progress per item
 - **Cancel** on any individual item - cancelling a mod also cancels the dependencies it dragged in
 - **Clear finished** to tidy up
 - Plain archive downloads, for when you'd rather install something by hand
+- **Not for Fika:** on an install that runs Fika, a version sp-mod marks as not working with Fika is asked about before it downloads. **No** leaves just that one out; the default is No.
 
 ## How an install actually runs
 The archive is downloaded and extracted into a hidden scratch folder inside your SPT install (`.tcfmm-work\`, swept of stale runs each time), then moved into place.
