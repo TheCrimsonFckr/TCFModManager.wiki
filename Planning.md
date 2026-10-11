@@ -27,14 +27,14 @@
 - Switching to any version - already in Details and versions, which lists every release with Update, Downgrade or Redownload - *Completed*
 - Author pages, and following an author - their new mods come with the update notifications - *Completed*
 - A right-click menu on every mod - *Completed*
+- Mod tools - launch the programs a mod ships from the Play page - *Completed*
+- Server without its window - the server log live on the Play page, and the game closed along with the server - *Completed*
+- Direct launch - start the game from the Play page without SPT's launcher (experimental, off by default, SPT 4.1.3 and later) - *Completed*
+- Diagnose logs - reads the server, BepInEx and game logs, names the mod at fault, and builds a report with private details taken out - *Completed*
+- Quick view - hover a mod for a preview - *Completed*
+- Page size options, including endless scrolling - *Completed*
+- Mod comments in the app - *Completed*
 
 ## Planned
 
 - Filter presets - save the filters you use under a name and switch between them on Browse and Installed - *Planned*
-- Mod tools - launch the programs a mod ships from the Play page - *Planned*
-- Server without its window - the server log live on the Play page, and the server closed along with the game - *Planned*
-- Direct launch - start the game from the Play page without SPT's launcher (experimental, off by default) - *Planned*
-- Diagnose logs - reads the server, BepInEx and game logs, names the mod at fault, and builds a report with private details taken out - *Planned*
-- Quick view - hover a mod for a preview - *Planned*
-- Page size options, including endless scrolling - *Planned*
-- Mod comments in the app - *Planned*

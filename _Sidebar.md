@@ -11,6 +11,7 @@
 ### - [Mod lists](Mod-lists)
 ### - [Configs](Configs)
 ### - [Dependencies and Conflicts](Dependencies-and-Conflicts)
+### - [Diagnose logs](Diagnose-logs)
 ### - [Mod footprint](Mod-footprint)
 ### - [Server map](Server-map)
 ### - [Downloads](Downloads)

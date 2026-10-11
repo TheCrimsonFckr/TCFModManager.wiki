@@ -20,7 +20,7 @@ If a mod says it is a different version from the one you know you have, **Confir
 ## Three ways to look at the list
 The buttons at the top of the page switch between them. They all show the same filtered, sorted mods - only the layout changes.
 
-- **Cards** - the paginated grid.
+- **Cards** - the paginated grid, up to 64 a page, or **Endless** - no pages, more cards load as you scroll down. Resting the mouse on a card shows the same preview as Browse.
 - **Groups** - your own MO2-style separators. Make a group, drag mods into it, collapse the ones you're not working on, and enable, disable or invert a whole group in one click. Drag a mod to the top edge of the window and the list scrolls for you.
 - **List** - one row per mod, scrolling continuously. Open a row for everything the app knows about that mod: its GUID, installed and published versions, install date, group, content flags, whether this app installed it or you did by hand, and the exact folders it occupies.
 
