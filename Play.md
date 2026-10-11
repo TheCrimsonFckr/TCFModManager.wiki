@@ -4,10 +4,13 @@ Starts the install rather than making you go and find it. It is the first page i
 - **Open launcher** opens `SPT.Launcher.exe`, where you pick a profile and start the game. Start the server first; the launcher has nothing to log in to without one.
 - **Restart** and **Stop** sit beside it, enabled only while the server is actually running. Both ask first, on the card, because a raid in progress does not survive either and there is no undo. Stop leaves the server down until you start it again.
 - Only this install's server counts. A second SPT install's server running on the same machine is neither shown as running here nor stopped.
-- **Server log** under the server card shows what the server is writing, live, and opens by itself when the server runs without its window. **Open logs folder** goes to the files.
+- **Server log** under the server card shows what the server is writing, live, and opens by itself when the server runs without its window. It reads like a console - dark, with errors in red and warnings in yellow - and the mouse wheel over it scrolls only the log; the page scrolls again once the log is at its end and the wheel has rested a moment. **Open logs folder** goes to the files.
 - **Close game** on the launcher card closes Escape From Tarkov, after asking. Tick **Close the game when the server stops** and the game goes whenever this install's server stops - **Stop**, its window closed, or a crash. Stop then closes the game first, while the server can still answer it; a restart from this page doesn't count.
 - **Mod tools** lists every program a mod put in your SPT folder - SVM's Greed, give-ui, and the like - with **Open**, its folder, and **Hide** for anything that isn't meant to be opened. A tool that needs the server running, or stopped, says so.
 - **Fika headless client** gets its own card, and only on a setup that has a headless launcher. A headless hosts raids for other people rather than being the one you play on, so it never shares a button with the game.
+
+## When the app closes or opens with the server up
+The server keeps running without the app. If this install's server is still up when you close the app - or quit it from the tray - you're asked: **Stop it and close**, **Leave it running**, or **Cancel**. If the app opens on a server that's already running (left up last time, or started some other way), it says so and offers **Go to Play**, **Stop it** or **Leave it running**. Nothing is asked when the app closes for its own update, or when Windows signs out.
 
 ## Starting SPT (Options)
 **Options - Starting SPT** has two switches:

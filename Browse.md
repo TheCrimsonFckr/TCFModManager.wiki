@@ -17,7 +17,7 @@ Each card shows the download count, the endorsement count when the mod has any, 
 | Not installed | Available for your SPT version |
 | Nothing compatible | The mod exists, but has no release for your SPT version |
 
-Rest the mouse on a card for a moment and a preview opens beside it - a bigger picture, the teaser, the download count and the SPT versions it runs on. It goes as soon as the mouse moves on.
+Rest the mouse on a card for about three seconds and a preview opens beside it - the whole picture, the teaser, the download count and the SPT versions it runs on. It goes as soon as the mouse moves on.
 
 Clicking a card opens its details - the mod's full description as sp-mod lays it out, with its tabs, tables, pictures and GIFs, and a link to its page on sp-mod. Links, pictures and videos in a description open in your browser. The **Comments** tab shows the mod's comments from sp-mod itself, so you can read and post there without leaving the app (sign in once inside the tab; it remembers you). Without Microsoft's WebView2 runtime the tab offers to open them in your browser instead. Already have the mod and want a clean copy of it? Use **Redownload** - it fetches and reinstalls the version you're on, which is the quickest fix for files that got edited or corrupted.
 
