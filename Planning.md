@@ -37,4 +37,4 @@
 
 ## Planned
 
-- Filter presets - save the filters you use under a name and switch between them on Browse and Installed - *Planned*
+- Nothing new lined up right now - ideas are welcome on the [Issues tab](https://sp-mod.com/mod/2945/tcf-mod-manager#issues)
