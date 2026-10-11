@@ -34,6 +34,8 @@
 - Quick view - hover a mod for a preview - *Completed*
 - Page size options, including endless scrolling - *Completed*
 - Mod comments in the app - *Completed*
+- Version conflicts - switch to the version that suits the most mods, or disable the one asking - *Completed*
+- Dependencies on Apply - a list's preview offers the mods its mods need that the list doesn't name - *Completed*
 
 ## Planned
 

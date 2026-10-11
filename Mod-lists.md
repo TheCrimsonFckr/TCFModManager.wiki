@@ -6,6 +6,8 @@ A **mod list** is a named set of mods and the versions of them you run. Capture 
 
 **Pin** the mods you want kept whatever list you apply - a HUD, a sound pack, the quality-of-life mods that don't belong on any one list. A pinned mod is never set aside: Preview lists it as **Pinned** instead, with a button to unpin it. Pin from that Preview row, or with **Pin** on the mod's opened card on the Installed page. A pinned mod shows a pin under its disable button on Installed, beside its name in any list's contents, and on its Browse card. Pins belong to your install and never travel with a list you share.
 
+**Also needed.** Preview asks sp-mod what the mods on the list need, and lists any the list doesn't name under **Also needed**, with what needs each one - to install, to enable, or to keep on when the list would otherwise set it aside. Ticked ones go with the apply; untick any you don't want. They are not added to the list itself unless you tick **Also add the ticked ones to this list** (your own lists only). One already installed at another version is left as it is - the Dependencies and Conflicts page judges versions. If sp-mod can't be reached, Preview says so and you can still apply.
+
 **Undo** puts the install back the way it was before the last apply. There is one undo point, kept up to date for you: applying a list replaces it, and using it clears it.
 
 > [!WARNING]
@@ -38,7 +40,7 @@ The review sorts the list into what each entry is, with a tick on every row:
 
 - **Parent mods missing** - an addon on the list whose mod isn't. An addon does nothing without its mod, so these are ticked for you.
 - **Mods** and **Addons** - what the list holds, at the version its page shows.
-- **Dependencies to add** - mods the list needs but doesn't name, with what needs each one. One with no version for the SPT is shown but can't be added.
+- **Dependencies to add** - mods the list needs but doesn't name, with what needs each one. One with no version for the SPT is shown but can't be added. When the mods that need one disagree on its version, it says which wants what.
 - **No version for your SPT** - see below.
 
 A list on sp-mod doesn't store versions: its page shows each mod's newest version for the list's SPT, or the newest outright when it names none. If that isn't the SPT you run, switch on **Use versions for SPT x** and every mod moves to its newest version for yours, each addon to the newest that fits its mod. Anything with nothing published for your SPT goes under **No version for your SPT**, unticked.
