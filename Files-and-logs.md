@@ -23,6 +23,8 @@ Everything lives next to the exe:
 | `Data\install-journal\` | A note for an install in progress, gone once it finishes; one left over means the app was stopped part way, and that mod is shown as partly installed |
 | `Data\overwritten\` | Files an install replaced that weren't another installed mod's, kept to put back when that mod is removed |
 | `Data\ConfigBaselines\` | A copy of the config files each mod version shipped, which is what lets an update tell your changes from the author's |
+| `Data\accepted_dependency_warnings.json` | Amber dependency warnings you accepted on Dependencies and Conflicts - per pair of versions |
+| `Data\dismissed_spt_warnings.json` | "Not for this SPT" warnings you dismissed on Installed - per mod, version and SPT |
 | `Data\mod_configs.json` | Your per-mod choice of what an update does with that mod's configs, and any unusual places it keeps them |
 | `Data\ServerMap\` | On a server: the shared key (`servermap-key.txt`), the list it publishes, and the map's machines (`clients.json`) |
 | `.tcfmm-update\` | Hidden. Only exists while an app update is downloading, or if one failed; cleaned up on the next launch |
