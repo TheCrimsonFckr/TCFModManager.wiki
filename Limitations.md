@@ -20,7 +20,8 @@
 - **Update, Redownload and Remove don't work on a disabled mod** - enable it first.
 
 ## Versions and compatibility
-- **Compatibility is judged from a mod's most recent releases**, not its whole history. A mod whose newest releases target a later SPT than yours reads as incompatible even if an older release of it would work - check the mod's page in that case.
+- **On Browse, compatibility is judged from a mod's most recent releases**, not its whole history. A mod whose newest releases target a later SPT than yours reads as incompatible even if an older release of it would work - check the mod's page in that case. On Installed, the version you actually have is checked against your SPT.
+- **Fika compatibility is only what the author set on sp-mod.** Most releases say *unknown*, and those are never flagged.
 - **Some version constraints can't be read.** Those mods show "SPT version unknown" and aren't filtered out, on the grounds that hiding something that might work is worse than showing it.
 - **Beta and pre-release version numbers** aren't compared precisely, so an update may not be flagged for a mod you're running a pre-release of.
 - **The catalog only covers SPT 3.10 and newer.** On older SPT, most of what you could install won't be listed.
