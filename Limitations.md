@@ -4,6 +4,7 @@
 - **A mod's version is only as good as what it declares.** Some authors forget to update it, and some mods work theirs out while the game runs, which the app can't read - those fall back to the DLL's file version. Either way, **Confirm as installed** puts it right.
 - **Conflicts are found from files, not from what mods do in game.** Two mods changing the same thing - the same item, trader or setting - can't be told from their files, so they don't show as a conflict.
 - **A listing can number its releases differently from the mod it installs.** A helper mod declaring 0.0.7 on a listing whose releases are 4.x shows an update that never clears. Confirm as installed ends it.
+- **Mods sharing a folder are told apart best when this app installed them.** For mods installed by hand, a plugin is matched by the ID it declares, and anything else in the folder, such as configs, data files or tools, goes to the mod that was there first. A mod with no ID on sp-mod, like SPT Realism Mod, can only be told apart when the app installed it or the others in its folder.
 
 ## Installing
 - **Archives have to be packaged normally** - a `BepInEx\`, `user\`, `SPT\` or `SPT_Runtime\` folder at the top, optionally inside one wrapper folder. A `plugins\` or `patchers\` folder without `BepInEx\` around it is placed under `BepInEx\`. Anything else is refused with a message telling you to install it by hand, rather than being scattered into your install.

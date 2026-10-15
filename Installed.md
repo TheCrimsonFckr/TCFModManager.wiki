@@ -52,6 +52,17 @@ A BepInEx patcher belongs to a mod rather than being one, so a patcher folder is
 
 Two things in `BepInEx\patchers` are deliberately left out, the same way core SPT plugins are: SPT's own preloader patcher, and general BepInEx utilities that mods bundle alongside themselves (currently FixPluginTypesSerialization). Neither is published on sp-mod, and neither is yours to manage from here.
 
+## Mods that share a folder
+Some mods install into another mod's folder. SPT Stance Overhaul and SPT Realism Common Lib, for example, both go into `BepInEx\plugins\Realism`. Each one still gets its own card, with its own version, updates and dependencies, and a line under its name saying where it lives: *Installed in the Realism folder, shared with SPT Realism Common Lib*.
+
+The app works out which files are whose from what it installed, and for mods you installed by hand, from the ID each plugin declares. Everything you do to one of them touches only its files:
+
+- **Disable** moves just that mod's files into `plugins.disabled`. If another mod in the folder needs it, you're asked whether to disable that one too.
+- **Remove** takes only that mod's files. The folder and the other mods stay.
+- **Update** replaces only that mod's files.
+
+The first mod to arrive keeps the folder's name for groups and pins. Later arrivals are named after their DLL, such as `spt-stance-overhaul`, so a mod already in your groups isn't renamed when another one moves in.
+
 > [!WARNING]
 > Mods installed with this app have every file they placed recorded, which is what makes a clean uninstall possible. Anything you installed by hand beforehand has no such record, so removing it takes its whole folder rather than a known file list.
 
