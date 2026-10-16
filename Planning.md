@@ -38,6 +38,7 @@
 - Dependencies on Apply - a list's preview offers the mods its mods need that the list doesn't name - *Completed*
 - Installed versions checked against your SPT (and Fika) - *Completed*
 - Themes - five built-in looks (Tarkov, OLED black, High contrast, Soft, Steam) and an editor to make and share your own - *Completed*
+- Ignore mods - hide listings you never want to see from Browse, author pages and new-mod notifications - *Completed*
 - Profile stats - the SPT launcher's profile page in the app: raid record, money and level progress for the picked profile, on a new Profile page beside the Server page - *Completed*
 
 ## Planned
