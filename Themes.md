@@ -11,7 +11,7 @@ The app comes in **Light** and **Dark**, plus five built-in themes, and you can 
 - **Steam** - the dark blue of the Steam store.
 - **Your own themes** - listed under these once you've saved one.
 
-The change happens straight away, with no restart. The built-in themes and your own stay as they are when Windows switches between light and dark. The Play page's server log keeps its own colours whatever the theme.
+The change happens straight away, with no restart. The built-in themes and your own stay as they are when Windows switches between light and dark. The Server page's log keeps its own colours whatever the theme.
 
 ## Making your own
 Click **Customise** beside the dropdown.

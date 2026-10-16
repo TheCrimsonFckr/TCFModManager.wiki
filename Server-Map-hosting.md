@@ -211,7 +211,7 @@ replaces the original, so hosting and playing on one machine does not turn your 
 
 **Publishing moves the revision when what you published has changed.** That number is what tells
 connected players their copy is stale: they see "the server is publishing revision 4; you have
-revision 3" on their Play page. Republishing an unchanged list changes nothing, so the number still
+revision 3" on their Profile page. Republishing an unchanged list changes nothing, so the number still
 means something when it does move.
 
 If somebody's copy looks stale anyway, they can press **Refresh from server** on the list itself,

@@ -4,7 +4,7 @@
 - **The same server mod installed twice** - SPT skips a server mod whose ID it finds twice, so **neither copy loads**.
 - **Different copies of one file** - two mods each shipping their own, different copy of a library. Only one copy loads, for everyone. Identical copies are fine and aren't listed.
 
-Each lists every mod involved with the folder it's in, and a button to open it. For a mod installed twice, **Keep this one** keeps that copy and removes the others the normal way - a mod's client and server halves together - so **Undo** on the Installed page can put them back. It's greyed out when removing a copy would also take files that aren't duplicated: hover it to see why, and use **Remove** on the Installed page instead. A mod in a conflict shows a red status on the Installed page, where **Show - Has conflicts** narrows the list to them and the status line counts them with a link here. The Play page warns too, without stopping you launching.
+Each lists every mod involved with the folder it's in, and a button to open it. For a mod installed twice, **Keep this one** keeps that copy and removes the others the normal way - a mod's client and server halves together - so **Undo** on the Installed page can put them back. It's greyed out when removing a copy would also take files that aren't duplicated: hover it to see why, and use **Remove** on the Installed page instead. A mod in a conflict shows a red status on the Installed page, where **Show - Has conflicts** narrows the list to them and the status line counts them with a link here. The Profile page warns too, without stopping you launching.
 
 **Dependencies** resolves the dependency tree of every installed mod that declares one, and reports each dependency's state against what's actually on disk.
 
@@ -13,7 +13,7 @@ Dependencies you've disabled are called out as disabled rather than missing. Any
 ## Version conflicts
 Mods often need a particular version of another mod - a WTT mod needing CommonLib 3.0.x, say. The page checks two sources, and treats them differently:
 
-- **The mod's own files** - the versions it declares, which are what SPT and BepInEx actually check. A miss here is **red**: the mod won't load. On the server side it is worse - SPT then loads **no server mods at all** - so a red banner at the top of the page names the mod, and the Play page warns before you start (it doesn't stop you).
+- **The mod's own files** - the versions it declares, which are what SPT and BepInEx actually check. A miss here is **red**: the mod won't load. On the server side it is worse - SPT then loads **no server mods at all** - so a red banner at the top of the page names the mod, and the Profile page warns before you start (it doesn't stop you).
 - **sp-mod's listing** - the versions the author listed. Authors often list one exact version when others work fine, so a miss here is only **amber**. If you've checked it works, **Accept** clears it for those two versions; it comes back if either one changes.
 
 The **Version conflicts** block above the per-mod lists shows one card per dependency that needs attention, with every mod asking for it and what each one needs. From there:

@@ -27,9 +27,9 @@
 - Switching to any version - already in Details and versions, which lists every release with Update, Downgrade or Redownload - *Completed*
 - Author pages, and following an author - their new mods come with the update notifications - *Completed*
 - A right-click menu on every mod - *Completed*
-- Mod tools - launch the programs a mod ships from the Play page - *Completed*
-- Server without its window - the server log live on the Play page, and the game closed along with the server - *Completed*
-- Direct launch - start the game from the Play page without SPT's launcher (experimental, off by default, SPT 4.1.3 and later) - *Completed*
+- Mod tools - launch the programs a mod ships from the Server page - *Completed*
+- Server without its window - the server log live on the Server page, and the game closed along with the server - *Completed*
+- Direct launch - start the game from the Profile page without SPT's launcher (experimental, off by default, SPT 4.1.3 and later) - *Completed*
 - Diagnose logs - reads the server, BepInEx and game logs, names the mod at fault, and builds a report with private details taken out - *Completed*
 - Quick view - hover a mod for a preview - *Completed*
 - Page size options, including endless scrolling - *Completed*
@@ -38,6 +38,7 @@
 - Dependencies on Apply - a list's preview offers the mods its mods need that the list doesn't name - *Completed*
 - Installed versions checked against your SPT (and Fika) - *Completed*
 - Themes - five built-in looks (Tarkov, OLED black, High contrast, Soft, Steam) and an editor to make and share your own - *Completed*
+- Profile stats - the SPT launcher's profile page in the app: raid record, money and level progress for the picked profile, on a new Profile page beside the Server page - *Completed*
 
 ## Planned
 
