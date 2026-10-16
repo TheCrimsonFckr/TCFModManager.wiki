@@ -17,6 +17,7 @@
 ### - [Downloads](Downloads)
 ### - [Monitor mode](Monitor-mode)
 ### - [Update notifications](Update-notifications)
+### - [Themes](Themes)
 ### - [App updates](App-updates)
 ### - [Files and logs](Files-and-logs)
 ### - [Limitations](Limitations)

@@ -26,6 +26,7 @@ Everything lives next to the exe:
 | `Data\accepted_dependency_warnings.json` | Amber dependency warnings you accepted on Dependencies and Conflicts - per pair of versions |
 | `Data\dismissed_spt_warnings.json` | "Not for this SPT" warnings you dismissed on Installed - per mod, version and SPT |
 | `Data\mod_configs.json` | Your per-mod choice of what an update does with that mod's configs, and any unusual places it keeps them |
+| `Data\themes\` | Your own themes, one file each - see [Themes](Themes) |
 | `Data\ServerMap\` | On a server: the shared key (`servermap-key.txt`), the list it publishes, and the map's machines (`clients.json`) |
 | `.tcfmm-update\` | Hidden. Only exists while an app update is downloading, or if one failed; cleaned up on the next launch |
 
