@@ -11,6 +11,8 @@ So the app checks each addon version against the mod you actually have installed
 
 > Needs Raid Review ^1.5.0 - you have 1.4.2
 
+Some authors put an SPT version where the mod's version belongs - ORBIT - Fika Addon asks for ORBIT ~4.1.6, which is ORBIT's own SPT range. When a requirement doesn't fit your mod but does fit your SPT, the app reads it as one it couldn't check: the addon shows as installed and can be installed, with a note saying the fit couldn't be confirmed.
+
 ## Installed addons
 Every addon you install gets its own card on the Installed page, with *Addon for* and its mod under its name - including the usual kind that installs into its mod's own folder (a sticker pack in `BepInEx\plugins\7Bpencil.WeaponCamoAndStickers`, say). It updates, disables and removes like any mod, and touches only its own files. A new addon card starts in its mod's group.
 
