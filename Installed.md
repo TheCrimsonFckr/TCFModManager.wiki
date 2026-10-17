@@ -29,7 +29,7 @@ The buttons at the top of the page switch between them. They all show the same f
 Installed has the same **Filter presets** section at the top of its Filters panel as [Browse](Browse); here a preset also keeps which view you were in. A preset naming a group you've since deleted shows all groups and says so.
 
 ## Acting on several mods at once
-Turn on **Multi select**, or just Ctrl-click a mod - in any of the three views. Shift-click ticks every mod between the last one you clicked and this one, and Ctrl+A ticks everything the filters match; Esc clears it. Ticked mods carry an accent edge, and the bar above the list acts on all of them: **Update selected**, **Enable selected**, **Disable selected** and **Remove selected**. Remove selected asks once for the lot, keeps their config files, and names any mod sp-mod warns may have changed your profile.
+Turn on **Multi select**, or just Ctrl-click a mod - in any of the three views. Shift-click ticks every mod between the last one you clicked and this one, and Ctrl+A ticks everything the filters match; Esc clears it. Ticked mods carry an accent edge, and the bar above the list acts on all of them: **Update selected**, **Enable selected**, **Disable selected** and **Remove selected**. Remove selected asks once for the lot, keeps their config files, and names any mod sp-mod warns may have changed your profile. If a selected mod has addons you didn't tick, it asks first whether those go too.
 
 ## Updating and the right-click menu
 A mod with an update shows an **Update** button on its card and its List row - one click queues it. Right-click any mod for the same actions its card has: details and versions, update, enable or disable, pin, open its folders, its sp-mod page, and remove. Right-click one of several ticked mods and the menu acts on all of them.
@@ -62,6 +62,8 @@ The app works out which files are whose from what it installed, and for mods you
 - **Update** replaces only that mod's files.
 
 The first mod to arrive keeps the folder's name for groups and pins. Later arrivals are named after their DLL, such as `spt-stance-overhaul`, so a mod already in your groups isn't renamed when another one moves in.
+
+Addons that install into their mod's folder get their own card the same way, with *Addon for* and the mod under their name. The mod's card doesn't repeat the shared-folder line for its own addons. Removing or disabling the mod asks whether to take its addons along - see [Addons](Addons#installed-addons).
 
 > [!WARNING]
 > Mods installed with this app have every file they placed recorded, which is what makes a clean uninstall possible. Anything you installed by hand beforehand has no such record, so removing it takes its whole folder rather than a known file list.

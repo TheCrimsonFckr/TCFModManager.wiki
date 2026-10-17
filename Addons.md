@@ -11,10 +11,19 @@ So the app checks each addon version against the mod you actually have installed
 
 > Needs Raid Review ^1.5.0 - you have 1.4.2
 
-Installed addons get their own card on the Installed page, labelled with the mod they belong to, and update the same way anything else does. **Mod lists cover them too** - capturing a list records your addons, and applying one installs, updates or disables them alongside your mods.
+## Installed addons
+Every addon you install gets its own card on the Installed page, with *Addon for* and its mod under its name - including the usual kind that installs into its mod's own folder (a sticker pack in `BepInEx\plugins\7Bpencil.WeaponCamoAndStickers`, say). It updates, disables and removes like any mod, and touches only its own files. A new addon card starts in its mod's group.
+
+- **Removing a mod** asks whether to remove its addons too - **Yes** by default. They go first, then the mod, and one **Undo** puts the lot back, listed as *Camo And Stickers and its addons*. A disabled addon is named and left in place.
+- **Disabling a mod** lists its addons with the mods that depend on it; **Disable these too** takes them along. Enabling the mod later offers back exactly the addons that went with it - not ones you'd turned off yourself.
+- **Multi select** works the same way, asking once for the whole selection.
+
+**Mod lists cover them too** - capturing a list records your addons, and applying one installs, updates or disables them alongside your mods. An addon goes to the same machines its own files say it's for, so a client-side sticker pack isn't sent to a server.
 
 > [!NOTE]
-> Installing an addon won't drag its parent mod in behind it - install the mod first, then its addon. Anything else the addon needs is offered the usual way, on the Downloads page. Applying a list that names an addon whose parent mod isn't installed (and isn't on that list either) skips it and tells you why, rather than downloading something nothing would load.
+> Installing an addon from its mod's dialog won't drag the mod in behind it - install the mod first, then its addon. Anything else the addon needs is offered the usual way, on the Downloads page.
+>
+> A mod list is different: **Preview** offers the mod of any addon on the list that the list doesn't name, under **Also needed**, at the newest version every listed addon accepts. And if a list pins an addon at a version that won't fit the version of its mod the list leaves you with, applying asks whether to take the newest one that does instead.
 
 > [!WARNING]
 > A mod list containing an addon needs this version of the app or newer to open. Sharing one with someone on an older build will tell them the file is too new - send them a list without addons, or ask them to update. Lists with no addons in them are unaffected.

@@ -32,7 +32,7 @@
 - **A list records mods and versions, never files.** Anything it names has to be gettable from sp-mod for the receiver to install it; mods that aren't are listed by name so they can be fetched by hand.
 - **Scope only narrows a list a server served you.** Your own lists apply whole on the machine that owns them - which is why a server box wants its own list as well as the one it publishes.
 - **There is one undo point**, replaced by each apply and cleared by using it. It puts mods back where they were; it is not a history.
-- **An addon that ships inside its parent's folder can be installed and updated by a list, but not set aside by one** - there is no folder of its own to move. Disabling the parent takes it along.
+- **An addon is only recognised if this app installed it.** Addons have no ID of their own in their files, so one copied in by hand is shown as part of its mod's folder, or as a folder nothing matched, rather than as an addon.
 - **A list you edited but never applied exports under its old revision number**, since a revision counts an apply. Apply before sharing if you want the receiver's copy to read as newer.
 - **An sp-mod list is read from its web page**, because sp-mod has no API for lists yet. If sp-mod changes that page, the import says the list may be incomplete rather than guessing.
 - **An sp-mod list's versions are the ones its page showed on the day you imported it.** Refresh from sp-mod picks up newer ones.
