@@ -71,6 +71,8 @@ Many mod authors say on their sp-mod page whether a mod belongs on a Fika headle
 - **Keep off headless** - the page says not to put it on a headless, and this entry still sends it there. **Make it Client only** (or **Server + Client** for a mod with a server half) beside the scope does what the page says.
 - **Headless needs it** - a badge when the page says the headless needs it. If you've taken the headless off that entry, it shows as a warning with a button to put it back.
 - Anything else the page says about a headless is in the row's tooltip.
+- **Keep** beside a Keep off headless hint hides it for that list on this PC, if you want the headless to have the mod anyway. It comes back if the mod's page changes its advice.
+- An addon uses its own sp-mod page first, and its mod's page when its own says nothing about a headless; the tooltip says which.
 
 Nothing changes until you press the button and save. The **Headless advice** entry in the scope filter shows just the rows with something to act on, and a capture tells you how many there are. Descriptions are read once and remembered, and read again when the mod's page changes. On a list you can't edit, the advice shows without the buttons.
 
