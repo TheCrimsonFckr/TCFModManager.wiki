@@ -11,6 +11,8 @@ So the app checks each addon version against the mod you actually have installed
 
 > Needs Raid Review ^1.5.0 - you have 1.4.2
 
+Requirements are read the way sp-mod reads them: `~1.17` is 1.17 up to below 2.0, `1.*` and `~1` are any 1.x, and a bare `1` or `1.16.0` is that release only. Looser forms such as `>= 1.0.1, < 2.0.0` or `v1.19.0` are read too. If a newer release of the mod would let a blocked addon in, the row says so: *Updating Camo And Stickers to 1.19.0 makes it available.*
+
 Some authors put an SPT version where the mod's version belongs - ORBIT - Fika Addon asks for ORBIT ~4.1.6, which is ORBIT's own SPT range. When a requirement doesn't fit your mod but does fit your SPT, the app counts it as fitting - the same way sp-mod's own page lists such an addon as compatible.
 
 ## Installed addons
@@ -19,6 +21,10 @@ Every addon you install gets its own card on the Installed page, with *Addon for
 - **Removing a mod** asks whether to remove its addons too - **Yes** by default. They go first, then the mod, and one **Undo** puts the lot back, listed as *Camo And Stickers and its addons*. A disabled addon is named and left in place.
 - **Disabling a mod** lists its addons with the mods that depend on it; **Disable these too** takes them along. Enabling the mod later offers back exactly the addons that went with it - not ones you'd turned off yourself.
 - **Multi select** works the same way, asking once for the whole selection.
+
+An addon's update is the newest version that fits the mod you have installed, and it updates in one click like a mod - its card's **Update** button, or **Update selected**. An addon whose installed version doesn't fit its mod shows the grey "nothing fits" status, with *Doesn't fit Camo And Stickers 1.19.0* on hover, and its card names a version that does fit when there is one, even an older one.
+
+To see your addons together: **Show only - Has installed addons** lists every mod with addons installed alongside those addons, and right-clicking a mod or one of its addons offers **Show Camo And Stickers and its addons**, which narrows the page to just that family. Its pill's X goes back.
 
 **Mod lists cover them too** - capturing a list records your addons, and applying one installs, updates or disables them alongside your mods. An addon goes to the same machines its own files say it's for, so a client-side sticker pack isn't sent to a server.
 
@@ -32,6 +38,16 @@ Every addon you install gets its own card on the Installed page, with *Addon for
 
 > [!WARNING]
 > **Update, Redownload and Remove are unavailable while a mod is disabled.** The record of what it installed points at folders it no longer occupies, so those actions would put files in the wrong place. Enable the mod first, then update it. Browse refuses a reinstall of a disabled mod for the same reason.
+
+## Updating a mod that has addons
+Updating, downgrading or redownloading a mod checks its installed addons against the version you pick. The update dialog lists them under **Your addons with 1.19.0** - *Fits*, *Doesn't fit - 1.1.0 does*, or *No version fits* - and rechecks as you pick another version.
+
+Pressing **Update** asks only when an addon is affected:
+
+- **An addon with another version that fits** - **Yes** (Update both) updates the mod and changes the addon to that version, queued behind the mod so cancelling the mod cancels it too. That version can be older than the one you have. **No** (Mod only) leaves the addon as it is.
+- **An addon with no version for the new one** - **Update anyway** goes ahead and disables the addon once the update has installed. Its files and settings stay, and you can enable it from its card. If the mod later goes back to a version the addon fits, the app offers to enable it again.
+
+**Update selected** and a card's **Update** button ask the same, once for the whole selection. When a selection has a mod and its addon, the addon gets the newest version that fits the mod's new version. In Monitor mode nothing is installed, so nothing is disabled.
 
 ## If a mod ends up in two places at once
 A move interrupted partway - or one done by hand - can leave the same mod in both the normal folder and the `.disabled` one. When that happens the card says so and offers **Sort out**: pick which copy to keep, and the other is moved into a hidden `.tcfmm-duplicates` folder inside your SPT install rather than deleted. Undo puts that back too.
