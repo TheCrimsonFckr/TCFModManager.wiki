@@ -2,6 +2,9 @@ Some mods have **addons** - extra content published against the mod itself rathe
 
 Addons aren't listed separately, because an addon is no use without its parent. Open a mod - from Browse or from Installed - and its addons are listed at the bottom of the dialog, each with its own version picker and Install button.
 
+### Finding an addon
+Search on Browse finds addons as well as mods, by name, teaser or `@author`. The mod an addon belongs to is listed in the results with the addon named on its card, and the matching addons are in an **Addons** bar above the results (collapsed until you open it; the **Addon matches** switch beside the search box turns it off). Clicking one opens a small window for just that addon - its versions, notes and **Install**, and a button to open its mod. A mod that your filters hide keeps its addons hidden too, and an addon sp-mod no longer ties to a mod opens its sp-mod page.
+
 The thing that makes an addon different from a mod is what it's measured against:
 
 ### A mod version says: which **SPT release** it needs.
