@@ -19,14 +19,14 @@ Requirements are read the way sp-mod reads them: `~1.17` is 1.17 up to below 2.0
 ### Installing an addon anyway
 Authors don't always update an addon's list of mod versions when the mod moves on - a Fika sync addon still listing Icebreaker 1.1.0 after Icebreaker 1.1.3 is out, say. If you know it works, press **Install anyway** under the blocked version and confirm. It installs like any addon, and its card on Installed shows **Installed anyway** (a warning, not "nothing fits"), naming the mod version its author doesn't list. When a version that does fit is published, it's offered as an ordinary update, and installing it takes the warning away. You can't install an addon anyway if its mod isn't installed.
 
-Updating the mod later doesn't quietly undo your choice: if no version of the addon fits the new version either, you're asked whether to keep it - **Yes** (the default) leaves it enabled, **No** disables it once the update has installed. A mod list you capture remembers it too, and applying that list installs the addon the same way.
+Updating the mod later doesn't quietly undo your choice: if no version of the addon fits the new version either, you're asked whether to keep it - **Keep enabled** (the default) leaves it enabled, **Disable after the update** disables it once the update has installed. A mod list you capture remembers it too, and applying that list installs the addon the same way.
 
 Some authors put an SPT version where the mod's version belongs - ORBIT - Fika Addon asks for ORBIT ~4.1.6, which is ORBIT's own SPT range. When a requirement doesn't fit your mod but does fit your SPT, the app counts it as fitting - the same way sp-mod's own page lists such an addon as compatible.
 
 ## Installed addons
 Every addon you install gets its own card on the Installed page, with *Addon for* and its mod under its name - including the usual kind that installs into its mod's own folder (a sticker pack in `BepInEx\plugins\7Bpencil.WeaponCamoAndStickers`, say). It updates, disables and removes like any mod, and touches only its own files. A new addon card starts in its mod's group.
 
-- **Removing a mod** asks whether to remove its addons too - **Yes** by default. They go first, then the mod, and one **Undo** puts the lot back, listed as *Camo And Stickers and its addons*. A disabled addon is named and left in place.
+- **Removing a mod** asks whether to remove its addons too - **Remove addons too** (the default) or **Remove the mod only**. They go first, then the mod, and one **Undo** puts the lot back, listed as *Camo And Stickers and its addons*. A disabled addon is named and left in place.
 - **Disabling a mod** lists its addons with the mods that depend on it; **Disable these too** takes them along. Enabling the mod later offers back exactly the addons that went with it - not ones you'd turned off yourself.
 - **Multi select** works the same way, asking once for the whole selection.
 
@@ -52,7 +52,7 @@ Updating, downgrading or redownloading a mod checks its installed addons against
 
 Pressing **Update** asks only when an addon is affected:
 
-- **An addon with another version that fits** - **Yes** (Update both) updates the mod and changes the addon to that version, queued behind the mod so cancelling the mod cancels it too. That version can be older than the one you have. **No** (Mod only) leaves the addon as it is.
+- **An addon with another version that fits** - **Update mod and addons** updates the mod and changes the addon to that version, queued behind the mod so cancelling the mod cancels it too. That version can be older than the one you have. **Update mod only** leaves the addon as it is.
 - **An addon with no version for the new one** - **Update anyway** goes ahead and disables the addon once the update has installed (one you [installed anyway](#installing-an-addon-anyway) is asked about separately, and kept unless you say otherwise). Its files and settings stay, and you can enable it from its card. If the mod later goes back to a version the addon fits, the app offers to enable it again.
 
 **Update selected** and a card's **Update** button ask the same, once for the whole selection. When a selection has a mod and its addon, the addon gets the newest version that fits the mod's new version. In Monitor mode nothing is installed, so nothing is disabled.
