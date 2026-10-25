@@ -16,6 +16,9 @@ So the app checks each addon version against the mod you actually have installed
 
 Requirements are read the way sp-mod reads them: `~1.17` is 1.17 up to below 2.0, `1.*` and `~1` are any 1.x, and a bare `1` or `1.16.0` is that release only. Looser forms such as `>= 1.0.1, < 2.0.0` or `v1.19.0` are read too. If a newer release of the mod would let a blocked addon in, the row says so: *Updating Camo And Stickers to 1.19.0 makes it available.*
 
+### Installing an addon anyway
+Authors don't always update an addon's list of mod versions when the mod moves on - a Fika sync addon still listing Icebreaker 1.1.0 after Icebreaker 1.1.3 is out, say. If you know it works, press **Install anyway** under the blocked version and confirm. It installs like any addon, and its card on Installed shows **Installed anyway** (a warning, not "nothing fits"), naming the mod version its author doesn't list. When a version that does fit is published, it's offered as an ordinary update, and installing it takes the warning away. You can't install an addon anyway if its mod isn't installed.
+
 Some authors put an SPT version where the mod's version belongs - ORBIT - Fika Addon asks for ORBIT ~4.1.6, which is ORBIT's own SPT range. When a requirement doesn't fit your mod but does fit your SPT, the app counts it as fitting - the same way sp-mod's own page lists such an addon as compatible.
 
 ## Installed addons
@@ -25,7 +28,7 @@ Every addon you install gets its own card on the Installed page, with *Addon for
 - **Disabling a mod** lists its addons with the mods that depend on it; **Disable these too** takes them along. Enabling the mod later offers back exactly the addons that went with it - not ones you'd turned off yourself.
 - **Multi select** works the same way, asking once for the whole selection.
 
-An addon's update is the newest version that fits the mod you have installed, and it updates in one click like a mod - its card's **Update** button, or **Update selected**. An addon whose installed version doesn't fit its mod shows the grey "nothing fits" status, with *Doesn't fit Camo And Stickers 1.19.0* on hover, and its card names a version that does fit when there is one, even an older one.
+An addon's update is the newest version that fits the mod you have installed, and it updates in one click like a mod - its card's **Update** button, or **Update selected**. An addon whose installed version doesn't fit its mod shows the grey "nothing fits" status, with *Doesn't fit Camo And Stickers 1.19.0* on hover, and its card names a version that does fit when there is one, even an older one. One you [installed anyway](#installing-an-addon-anyway) shows **Installed anyway** instead.
 
 To see your addons together: **Show only - Has installed addons** lists every mod with addons installed alongside those addons, and right-clicking a mod or one of its addons offers **Show Camo And Stickers and its addons**, which narrows the page to just that family. Its pill's X goes back.
 
