@@ -31,6 +31,7 @@
 - Server without its window - the server log live on the Server page, and the game closed along with the server - *Completed*
 - Direct launch - start the game from the Profile page without SPT's launcher (experimental, off by default, SPT 4.1.3 and later) - *Completed*
 - Diagnose logs - reads the server, BepInEx and game logs, names the mod at fault, and builds a report with private details taken out - *Completed*
+- Report a problem - one button builds a report for the Issues tab with your versions and the app's log, personal details taken out; also from Details beside a failure and after an unexpected error - *Completed*
 - Quick view - hover a mod for a preview - *Completed*
 - Page size options, including endless scrolling - *Completed*
 - Mod comments in the app - *Completed*
@@ -40,8 +41,11 @@
 - Themes - five built-in looks (Tarkov, OLED black, High contrast, Soft, Steam) and an editor to make and share your own - *Completed*
 - Ignore mods - hide listings you never want to see from Browse, author pages and new-mod notifications - *Completed*
 - Profile stats - the SPT launcher's profile page in the app: raid record, money and level progress for the picked profile, on a new Profile page beside the Server page - *Completed*
+- Server and Profile on one page - with the server in its own window, the Server page's cards can sit on Profile - *Completed*
+- Quick play - the server and your last profile in one click, from the sidebar, the tray or a desktop shortcut - *Completed*
 - Addons - every installed addon gets its own card, removing or disabling a mod can take its addons with it, and mod lists offer an addon's missing mod and catch addon versions that won't fit - *Completed*
+- Linux - the Windows build running under Wine or Proton, in the same prefix as your SPT game - see [Linux](Linux) - *Completed*
 
 ## Planned
 
-- Nothing new lined up right now - ideas are welcome on the [Issues tab](https://sp-mod.com/mod/2945/tcf-mod-manager#issues)
+- More ideas are welcome on the [Issues tab](https://sp-mod.com/mod/2945/tcf-mod-manager#issues)
