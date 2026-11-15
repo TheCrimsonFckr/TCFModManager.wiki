@@ -171,8 +171,9 @@ their "you are behind" list.
 
 Scope is worked out for you when you capture a list, from where the mod's files actually live. To
 change one: select the list, find the row, and pick from its **scope dropdown**. If the mod's sp-mod
-page says it doesn't belong on a headless, the row says so and offers the change - see
-[Headless advice](Mod-lists#headless-advice). Then **Save**, then **Publish to this server** again.
+page says it doesn't belong on a headless, or the list says it belongs somewhere else, the row says
+so and offers the change - see [Where it goes](Mod-lists#where-it-goes). Then **Save**, then
+**Publish to this server** again.
 
 The **scope filter** above the list matches one exactly, which is the question you have while tidying
 one: what have I already pruned, and what is still carrying the capture default?
@@ -189,9 +190,13 @@ One list still covers everybody. The machine reading it takes the entries scoped
   not need. Nothing on disk separates a bot overhaul from a HUD widget, so the guess goes the safe
   way: a headless carrying a spare mod costs nothing anyone can see, while one missing an item or bot
   mod is felt by everybody in the raid it is hosting.
-- **A headless still takes Server only entries.** It is a full SPT install, and a server-only entry
-  is a whole mod rather than half of one. **Server + Client** is how you say the server and the
-  players need this and the headless does not.
+- **A headless that also runs the server** (started from the server's own SPT folder) takes
+  everything naming the server or the headless. **One on its own machine** takes only what names the
+  headless, plus a server mod when something it runs needs it or its sp-mod page says the headless
+  does. **Server + Client** is how you say the server and the players need this and the headless
+  does not.
+- **Mods go whole.** A machine gets both halves of a mod or neither, and a mod the list keeps off a
+  machine is set aside there.
 - **The headless machine has to know what it is.** On that machine: **Options** → **What this
   machine is**. The app asks by itself when you set the install folder and it finds
   `FikaHeadlessManager.exe`; until somebody answers, the machine is treated as an ordinary player,

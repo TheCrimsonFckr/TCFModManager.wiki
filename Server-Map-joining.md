@@ -65,8 +65,10 @@ headless has `SPT.Server.exe`, BepInEx and a game client exactly like a player's
 manager lives somewhere else, or is named something else, point **Options** → **Fika headless
 launcher** at it - it does not have to be inside the install folder.
 
-This only ever narrows a list a server served you. Your own lists apply whole, and nothing here
-changes what you can install by hand.
+This narrows a list a server served you, and on a dedicated headless your own lists too. Anywhere
+else your own lists apply whole, and nothing here changes what you can install by hand. Both switches
+on is a setup Fika doesn't use - a headless runs from its own copy of SPT - so Options warns and the
+machine is treated as a player.
 
 ## Get the server's mod list?
 
@@ -164,6 +166,7 @@ own marked *This machine*:
 - A coloured line for where it stands against the server's list - green when it has everything,
   amber or red naming what is outstanding.
 - Mods it has that are not on the list, and an expander with everything it has installed.
+- Mods it still has on that the list keeps off it - what its next apply will set aside.
 
 It refreshes every minute while the page is open. **Refresh** sends your own report first, so your
 card always shows what you see on your own screen.
