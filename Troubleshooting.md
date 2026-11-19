@@ -19,11 +19,11 @@ The sp-mod API is rate limited at the edge (roughly 40 requests per 10 seconds, 
 ## A download fails with 502, 503 or 504
 That's the server, not your connection: sp-mod, or the site the mod's file is hosted on (often github.com), didn't answer in time or turned the request away. The card says which. The app has already tried again for about a minute before showing it. Give it a few minutes, then **Retry** - or **Retry failed** for a whole list. If it keeps happening for one mod only, try the download button on its sp-mod page: if that fails too, it's the file host.
 
+## A download fails with 404 or 403
+The file host turned the download away. **404** (or 410) means the file for that version is gone - the author removed or replaced it. Check the mod for a newer version and install that. If there isn't one, tell the mod's author. **403** (or 401) means the host refused it - try again later, and tell the author if it keeps happening. The card names the host that answered.
+
 ## A mod I installed by hand isn't listed under Installed
 It isn't in `BepInEx\plugins`, `BepInEx\patchers` or one of the `user\mods` layouts - see Limitations for the folder shapes that aren't scanned. A mod that *is* listed but shows as not found on sp-mod is there, just unmatched.
-
-## The Update or Remove button is greyed out
-The mod is disabled. Enable it first - see [Disabling mods](Disabling-mods).
 
 ## A mod I disabled is still loading in game
 Check it isn't installed twice. If the same mod sits in both the normal folder and the `.disabled` one, its card says so and offers **Sort out** to keep one copy and set the other aside.
@@ -44,7 +44,7 @@ Your existing version is untouched and still works - that's by design. The new b
 You applied a list that names none of them - usually the pruned one meant for players - on the machine that hosts. Nothing was deleted: press **Undo** on the Mod lists page and everything comes straight back. Keep two lists on that machine, one to apply there and one to publish.
 
 ## The list from my server never updates
-Press **Refresh from server** on the list, on the Mod lists page. It asks again whether or not the revision has moved. If you are the operator and clients aren't seeing a change, publish again after saving - publishing is what hands the new version out.
+Press **Refresh from server** on the list, on the Mod lists page. It asks again whether or not the revision has moved. If you are the operator and clients aren't seeing a change, **Preview** and **Serve** after saving - serving is what hands the new version out.
 
 ## My headless installed a pile of mods it doesn't need
 It is reading as an ordinary player. **Options - What this machine is** says whether anybody plays there and whether it runs a headless client; a served list is only trimmed once that is answered. If the app never asked, it didn't find `FikaHeadlessManager.exe` at the top of the install folder - point **Options - Fika headless launcher** at it.

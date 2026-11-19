@@ -5,6 +5,8 @@ While anything is downloading or installing, a bar along the bottom of the windo
 - Live progress per item
 - **Cancel** on any individual item - cancelling a mod also cancels the dependencies it dragged in
 - **Clear finished** to tidy up
+- **Pause** - nothing new starts downloading until **Resume**; a download already under way finishes. It's also on the downloads bar. A pause doesn't survive closing the app.
+- **Free space** - when the queue starts, it checks your SPT drive has room for about three times what it's about to download, plus 500 MB. If not, it pauses before anything starts and says how much it needs and how much is free; **Download anyway** goes ahead.
 - Plain archive downloads, for when you'd rather install something by hand
 - **Not for Fika:** on an install that runs Fika, a version sp-mod marks as not working with Fika is asked about before it downloads. **Cancel** (the default) leaves just that one out; **Install anyway** or **Download anyway** goes ahead.
 
