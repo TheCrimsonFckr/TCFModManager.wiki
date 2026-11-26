@@ -19,6 +19,8 @@ Each card shows the download count, the endorsement count when the mod has any, 
 | Not installed | Available for your SPT version |
 | Nothing compatible | The mod exists, but has no release for your SPT version |
 
+**Card layout**, in **Filters and view options**, picks which lines a card shows and in what order, its size, its width and its picture - small at the left, a banner across the top, or none. **Edit card layouts** there makes your own; see [Card layouts](Installed#card-layouts). Browse keeps its own layouts apart from Installed's.
+
 Rest the mouse on a card for about three seconds and a preview opens beside it - the whole picture, the teaser, the download count and the SPT versions it runs on. It goes as soon as the mouse moves on.
 
 Clicking a card opens its details - the mod's full description as sp-mod lays it out, with its tabs, tables, pictures and GIFs, and a link to its page on sp-mod. Links, pictures and videos in a description open in your browser. The **Comments** tab shows the mod's comments from sp-mod itself, so you can read and post there without leaving the app (sign in once inside the tab; it remembers you). Without Microsoft's WebView2 runtime the tab offers to open them in your browser instead. Already have the mod and want a clean copy of it? Use **Redownload** - it fetches and reinstalls the version you're on, which is the quickest fix for files that got edited or corrupted.
@@ -34,4 +36,4 @@ Click an author's name - on a card, in a mod's details, or on the Installed page
 ## Ignoring mods
 Right-click a card and pick **Ignore** to hide a mod you never want to see. It leaves Browse, its author's page and the new-mod [update notifications](Update-notifications). Ignored mods are hidden whatever else you filter by. To see them, tick **Ignored mods** under **Show only** - the page then shows only your ignored mods - and right-click one and pick **Stop ignoring** to bring it back. They're also listed in **Options - Ignored mods**, each with **View mod page** and **Stop ignoring**.
 
-Ignoring only changes what you browse. An installed mod you ignore still updates, and can still be offered when another mod needs it. The list is kept with the app's other settings in `Data\settings.json`.
+Ignoring only changes what you browse. An installed mod you ignore still updates, and can still be offered when another mod needs it. The list is kept with the app's other settings in `data\settings.json`.

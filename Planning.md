@@ -53,14 +53,19 @@
 - A warning for mods that need a mod that isn't installed or is switched off, before you launch - *Completed*
 - Let SPT clean a profile it won't load, from Diagnose logs and Play - *Completed*
 - Start the Fika headless along with the server - *Completed*
+- Profiles checked before mods go - which profile holds items from a mod you're about to remove or disable, and how many - *Completed*
+- Go back to the version before an update, and link a hand-installed mod to its sp-mod page - *Completed*
+- Updates in dependency order - *Completed*
+- Pause that stops downloads under way, unfinished downloads kept when the app closes, and the unpacked size in the queue - *Completed*
+- Mods that only update together offered together, and a Held back filter - *Completed*
+- Group colours - 11 colours, as a tint on group headers and chips - *Completed*
+- Clean profiles when mods go - skills, bot roles, items and traders taken out of the profiles you tick, with a backup first - *Completed*
+- A crash bar when the server, the game or the Fika headless crashes, naming the mod when it can - *Completed*
+- Diagnose cards for a server that gave up while starting, and for Fika's own problems - *Completed*
+- Back and Forward through the pages you've visited - *Completed*
 
 ## Planned
 
-- Profiles checked before mods go - which profile holds items from a mod you're about to remove or disable, and how many - *Planned*
-- Go back to the version before an update, and link a hand-installed mod to its sp-mod page - *Planned*
-- Updates in dependency order - *Planned*
 - Find the broken mod - start the server with halves of your server mods off until the one stopping it is found - *Planned*
-- A crash bar after the server or game crashes, and Diagnose cards for Fika's own problems - *Planned*
 - Copies of your character from a friend's Fika server, kept on your PC - *Planned*
-- Back and Forward through the pages you've visited - *Planned*
 - More ideas are welcome on the [Issues tab](https://sp-mod.com/mod/2945/tcf-mod-manager#issues)

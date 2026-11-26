@@ -15,7 +15,11 @@ Mods can be removed from here too.
 
 **An update that would break another mod isn't offered.** sp-mod knows which versions of a mod each of your other mods accepts, and holds back a release that one of them can't take - CommonLib 3.0.6, say, while Black and Blue needs a 2.0.x. The card then says so ("Update to 3.0.6 held back: Black and Blue needs up to 2.0.31") and isn't counted as an update - not in the update filter, not by **Update selected**, not in a notification. When an older release that every one of those mods accepts is still newer than yours, that one is offered instead. You can still pick the held release in the dialog; it shows the same note.
 
+**Some held-back updates go together.** Two mods that each need an exact version of the other - ISB Aishi and ISB Special Forces, say - can never update one at a time, so sp-mod holds both back. The manager asks sp-mod whether they'd be fine updated together, and when they would, both show as updates again with "Updates together with ..." on the card. **Update**, **Update selected** and the update dialog then install them together. To find every update still held back, pick **Held back by sp-mod** in the update status filter.
+
 **Skip an update you don't want.** Right-click a mod with an update and pick **Skip this update (version)**. Until a newer release comes out it isn't counted as an update - not in the update filter, not by **Update selected**, not in a notification - and the card says which version you're skipping. **Stop skipping** on the same menu takes it back, and the skipped release can still be installed from **Details and versions**.
+
+**Go back after an update.** Right-click a mod you updated and pick **Go back to (version)** - the menu says how long the old version is kept. The old version comes back from the copy kept when you updated, with its configs as they were before the update, keeping any setting you changed since. A file of another mod that the update replaced goes back too. The version you left is kept the same way, so the menu can take you forward again. It's offered for as long as removed mods are kept (**Options, Keep removed mods**), and not while part of the mod is disabled or an install is running.
 
 A line under the toolbar says when the versions shown were last read from sp-mod.
 
@@ -26,6 +30,8 @@ A mod this app installed is known exactly - its listing and version come from th
 
 If a mod says it is a different version from the one you know you have, **Confirm as installed** in its details records the right one, and that wins from then on.
 
+**Link it to its sp-mod page.** When nothing matches, right-click the mod, pick **Link to its sp-mod page...** and paste the link of its mod or addon page. The card takes that page's name, page and updates; nothing on disk changes. An addon that lives inside its mod's folder is linked from the mod's menu - **Link an addon in this folder...**, paste the addon's link, and tick which files are the addon's - and then gets a card of its own. **Files of (addon)...** on the mod's menu changes the files. **Clear override** in the details takes a link off, and once the app installs or updates the mod itself, its own record takes over. Links are kept in `data\modLinks.json`.
+
 ## Three ways to look at the list
 The buttons at the top of the page switch between them. They all show the same filtered, sorted mods - only the layout changes.
 
@@ -35,13 +41,19 @@ The buttons at the top of the page switch between them. They all show the same f
 
 Installed has the same **Filter presets** section at the top of its Filters panel as [Browse](Browse); here a preset also keeps which view you were in. A preset naming a group you've since deleted shows all groups and says so.
 
+## Card layouts
+**Card layout**, in **Filters and view options**, picks what each card shows, in what order, and how big it is - pin it to the bar like any section. **Default** is the app's own and can't be changed. **Edit card layouts** there makes your own: **New** or **Duplicate**, then tick the things each card shows and drag them into order. Set the **Size** (Compact, Normal or Roomy), the **Card width** (narrow cards fit more to a row) and a **Picture** - none, small at the left, or a banner across the top. The preview shows a real mod from the page as a card and as a List row, and the page behind it changes as you go.
+
+The mod's name and status icon are always there. Besides what the card shows today, a layout can add the picture, category, downloads, last updated on sp-mod, installed on, the SPT fit note and the teaser. The on/off and Update buttons can be taken off the card; both stay on the right-click menu. A layout also sets what **Groups** rows show, on one line under the name, and has its own list of what **List** rows show. **Open details in a window** takes the dropdown off the cards: a click opens **Details and versions**, with an **Install details** section at the top holding what the dropdown showed, and the folder, pin and remove buttons sit on the card. **Save as default** remembers the layout you're on, and a filter preset keeps it too. Layouts are kept in `settings.json`.
+
 ## Groups
 - **Putting mods in a group** - drag them in, or right-click a mod and open **Add to group**: pick a group, **New group...** to make one, or **Remove from group** to put it back in Ungrouped. With several mods ticked, the menu and a drag both move all of them.
 - **Icons** - click the small picture button before a group's name to give it an icon. There are 31, drawn for the app in the same style as the rest of its icons, with a search box; **No icon** takes it off. The icon shows on the group's header, on its mods' group chips in every view, in the Group filter and in the Add to group menu. Groups have no icon until you give them one.
+- **Colours** - click the dot after a group's icon to give it one of 11 colours; the dashed circle takes it off. The group's header and its chip on cards and List rows take a soft tint of it - the text keeps your theme's colour - and the Group filter and the Add to group menu show a dot. Groups have no colour until you give them one.
 - **Renaming** a group to a name another group already has offers to merge the two.
 
 ## Notes on a mod
-Right-click a mod and pick **Add a note...** for a line of your own - *needs a config change*, *broke with X*. It shows under the mod's name in every view and the search finds it. **Edit note...** changes it; clear the box to take it off. Notes are kept in `Data\mod_notes.json`.
+Right-click a mod and pick **Add a note...** for a line of your own - *needs a config change*, *broke with X*. It shows under the mod's name in every view and the search finds it. **Edit note...** changes it; clear the box to take it off. Notes are kept in `data\modNotes.json`.
 
 ## Acting on several mods at once
 Turn on **Multi select**, or just Ctrl-click a mod - in any of the three views. Shift-click ticks every mod between the last one you clicked and this one, and Ctrl+A ticks everything the filters match; Esc clears it. Ticked mods carry an accent edge, and the bar above the list acts on all of them: **Update selected**, **Enable selected**, **Disable selected** and **Remove selected**. Remove selected asks once for the lot, keeps their config files, and names any mod sp-mod warns may have changed your profile. If a selected mod has addons you didn't tick, it asks first whether those go too.
@@ -86,7 +98,7 @@ Addons that install into their mod's folder get their own card the same way, wit
 > Mods installed with this app have every file they placed recorded, which is what makes a clean uninstall possible. Anything you installed by hand beforehand has no such record, so removing it takes its whole folder rather than a known file list.
 
 ## Your configs aren't thrown away
-If a server mod has config files of its own (`user\mods\<mod>\config\*.json`), removing it asks what you want done with them: keep them - they're moved to a timestamped folder under `Data\LegacyConfigs\`, with their original paths intact so the folder can be copied back over your SPT install - or delete them with the rest of the mod. Updating a mod always keeps a copy, without asking, and carries your settings into the new version - see [Configs](Configs).
+If a server mod has config files of its own (`user\mods\<mod>\config\*.json`), removing it asks what you want done with them: keep them - they're moved to a timestamped folder under `data\legacyConfigs\`, with their original paths intact so the folder can be copied back over your SPT install - or delete them with the rest of the mod. Updating a mod always keeps a copy, without asking, and carries your settings into the new version - see [Configs](Configs).
 
 Client mod settings live in `BepInEx\config`, outside the mod's own folder, so removing a mod never touches them. If a mod's download ships its own settings file, it's only placed when you don't have one yet - an install or update never puts the mod's defaults over settings you've already got.
 
@@ -96,6 +108,11 @@ Remove doesn't delete anything straight away. The mod's files move to a hidden `
 A mod whose sp-mod page warns that it may make permanent changes to your profile - many traders, SVM, Skills Extended - says so at the top of its removal question, with where to find Undo and the profile backup if the profile won't load afterwards.
 
 A removal only takes what is provably the mod's. It leaves a file that changed since it was installed, a file another installed mod also uses, and anything belonging to SPT, BepInEx or the game - and it puts back any file the mod had replaced when it went in. The result line says what was left and why. If the mod's folder has to stay because it holds files the mod didn't install - a note you added, say - the result says so, and that folder's card is marked as left behind by the removal.
+
+## Profiles are checked before mods go
+Before mods are removed or disabled - here or by a mod list - the app reads this install's profiles (`user\profiles`, headless ones included) and, when any of them hold something from those mods, says so in the question: each profile and mod with how many items and traders, opening to the items by name. A mod that adds its own values to the server through an SPT 4.1 prepatch - Skills Extended's skills, ISB Special Forces' bot types - is named too: once it's off, a profile holding those values won't open in the game, and once it's removed, the server can't load it.
+
+**Clean the profiles while you're at it.** The same question lists every profile with something to take out, each ticked: the mods' items (with everything inside or attached to them, from the stash, mail, insurance and builds), their traders, their skills, and a bot role of theirs in the last cause of death. Untick any profile you'd rather leave alone. Once the mods have gone, the ticked profiles are cleaned and a **Profiles cleaned** window lists what came out of each. Every profile is backed up first, and it's all or none - if one can't be cleaned, none are changed. SPT's own clean-up of mod items in `core.json` is turned on too when it's off, so it catches anything left. Skill progress taken out doesn't come back if you turn the mod on again; the backup is the way back. For mods already gone, see [Diagnose logs](Diagnose-logs#a-profile-spt-wont-load).
 
 ## Your SPT profiles are backed up
 Before the app installs, updates, removes, disables or enables mods, or applies a mod list, it copies your SPT profiles (`user\profiles`) - whenever they have changed since the last copy, so a list of twenty mods takes one copy, not twenty. Removing a mod can leave a profile holding items SPT no longer knows, and then it won't load; putting back a copy from before brings your character back. The copies are under **Options, SPT profile backups**: **Restore** on any of them (with SPT closed), **Back up now** for one of your own, and **Open folder**. The last 10 are kept. SPT's own backups inside the profiles folder are left out.
