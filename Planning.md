@@ -66,6 +66,6 @@
 
 ## Planned
 
-- Find the broken mod - start the server with halves of your server mods off until the one stopping it is found - *Planned*
+- Find the mod causing it - start the server with halves of your server mods off until the one stopping it is found - *Planned*
 - Copies of your character from a friend's Fika server, kept on your PC - *Planned*
 - More ideas are welcome on the [Issues tab](https://sp-mod.com/mod/2945/tcf-mod-manager#issues)
