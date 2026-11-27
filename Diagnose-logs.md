@@ -37,7 +37,7 @@ When the server's last run logged a problem - it wouldn't start, or it filled it
 It reads the plugins, it doesn't run them: a mod that only finds what it changes once the game is running can't be seen this way, so a mod that isn't listed can still be the problem.
 
 ## Find the client mod causing it
-For a problem in the game, **Find the client mod causing it** is on the Check client mods card, and on the red bar when the game crashes. It starts the game a few times, with client mods turned off in halves, until it can name the mod the problem comes with, or the two that clash.
+For a problem in the game, **Find the mod** is on the Check client mods card, and on the red bar when the game crashes. It starts the game a few times, with client mods turned off in halves, until it can name the mod the problem comes with, or the two that clash.
 
 - **Each start** goes the way Quick play does: PLAY for the profile picked on the Play card, or else the server and the SPT launcher, where you press Play. Play until you'd expect the problem, then answer on the card: **It broke**, **It worked** or **Not sure** (which starts the game again with the same mods). If you close the game first, the app comes to the front and asks. If the game is still running when you answer, the app closes it.
 - **Only the client half** of a mod is switched, and the server keeps running between starts. Patchers stay on. A mod is never on without what it needs.
