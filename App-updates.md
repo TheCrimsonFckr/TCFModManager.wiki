@@ -12,6 +12,8 @@ All of it goes through sp-mod: the check reads the public API, the download is t
 
 Closing the banner skips that release - it won't come back for that version, though anything published later will.
 
+**Version history.** At the bottom of the update page, **Version history** lists the app's 5 newest versions on sp-mod, with yours marked **Installed**. Click one to read its notes, as published on sp-mod.
+
 **How the swap works.** A running program can't overwrite itself, so this is done from outside it. The new release is downloaded into a hidden `.tcfmmUpdate\` folder next to the exe and checked before anything else happens. The app then starts a small script, closes itself, waits until it has fully exited, copies the new build in, and starts it again.
 
 The copy only adds and replaces files - it never mirrors the folder - so `data\`, `staging\` and `LegacyConfigs\` are left exactly as they were. Your SPT path, install history and kept configs all survive an update.
