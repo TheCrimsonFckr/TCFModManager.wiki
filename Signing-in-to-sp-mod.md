@@ -5,7 +5,7 @@ Press the person button at the top of the window, left of the **?**, or open **O
 
 Tick **Remember me** on that page to stay signed in. Without it you're signed out when the app closes, as in a browser. **Options**, **sp-mod account** says which one you have.
 
-Signing in needs Microsoft's Edge WebView2 Runtime, which Windows 10 and 11 normally have. Without it, **Options** offers **Get WebView2**.
+Signing in needs Microsoft's WebView2 Runtime, which Windows 10 and 11 normally have. The Edge browser itself isn't needed, and it works with Edge uninstalled. Without it, **Options** offers **Get WebView2**.
 
 ## What it changes
 - **Downloads count.** Every download the app makes while you're signed in counts on your sp-mod account, so a mod's page shows the version you have and when you downloaded it, as it would after downloading from the site.
@@ -22,4 +22,4 @@ Press the person button and pick **Sign out**, or press **Sign out** in **Option
 - You sign in on sp-mod's own page, over HTTPS. The window shows a padlock and the page's address.
 - Your password goes to sp-mod, never to this app. The app doesn't see it or keep it, and password saving and autofill are off in the sign-in window.
 - The sign-in window only goes to sp-mod and Discord. Any other link opens in your browser.
-- What stays on your PC is sp-mod's sign-in cookie, in the app's `data\webView2\` folder. As in Edge, Windows encrypts it so that only your Windows account can read it.
+- What stays on your PC is sp-mod's sign-in cookie, in the app's `data\webView2\` folder. Windows encrypts it so that only your Windows account can read it.
