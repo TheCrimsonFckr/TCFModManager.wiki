@@ -75,7 +75,7 @@ Pin the sections you use most and they sit in a row under the search bar as drop
 
 Disabled mods carry a red **DISABLED** tag, in every view.
 
-A mod's author is a link to their page, and the right-click menu has **More by** and **Follow** for them - see [Browse](Browse#authors).
+A mod's author is a link to their page, and the right-click menu has **More by** and **Follow** for them - see [Browse](Browse#authors). The menu can **Follow** the mod or addon itself too - see [Following mods](Browse#following-mods).
 
 > [!NOTE]
 > Groups are yours to organise however you like - SPT never sees them. They do matter for one thing: disabling a whole group at once.
