@@ -19,7 +19,7 @@ Every list's contents show the same badge on each row against this install - *Mi
 **Undo last apply** (bottom left) puts the install back the way it was before the last apply. There is one undo point, kept up to date for you: applying a list replaces it, and using it clears it.
 
 > [!WARNING]
-> The disable half needs the game and the server closed - BepInEx holds the files it has loaded open. Preview says so before you apply.
+> The disable half needs the game and the server closed - BepInEx holds the files it has loaded open. Preview says so before you apply. With only the server running, **Stop the server, apply and start it again** under that warning asks first, stops the server, applies the list, and starts the server again once the list's downloads have installed.
 
 ## Editing a list
 The pencil next to a list's name renames it (Enter saves, Esc cancels). Everything else you do to the list as a whole - export, copy, publish, refresh, stop following, delete - is in its **⋯** menu.
