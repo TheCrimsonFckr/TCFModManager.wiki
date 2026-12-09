@@ -43,7 +43,7 @@ Preview and Apply are switched off while there are unsaved changes, and the page
 
 What travels is a manifest - "install mod 2426 at version 5" - and never mod files. The receiving app downloads from sp-mod.com exactly as it would for any other install, which is faster than anything a person could serve you, costs the sender no bandwidth, raises no redistribution question, and keeps the mod author's download count honest.
 
-- **A list you imported is read-only**, and so is one a server served you - a blue bar above its mods says so. **Make a copy** on that bar (or in **⋯**) turns it into one of your own, pointing back at where it came from.
+- **A list you imported is read-only**, and so is one a server served you - a short *Read only* notice above its mods says so (hover it for more). **Make a copy** on that notice (or in **⋯**) turns it into one of your own, pointing back at where it came from.
 - **Mods the catalog cannot resolve** - GitHub-only mods, hand-built things - are listed by name rather than quietly dropped, so you know what to go and fetch yourself.
 - **A locked version that has since been withdrawn** asks rather than failing: it offers the nearest version and lets you untick anything you would rather skip.
 
@@ -57,7 +57,7 @@ A list can carry mod configs as well as mods. On your own list, the settings but
 
 Configs go to players only, never to a headless. A server mod's configs go too. On a player that doesn't run that mod's server half, they're kept with the list for playing offline later, not applied.
 
-On a list someone else made, imported or served to you, **Configs from this list** shows above its mods:
+On a list someone else made, imported or served to you, **Configs from this list** shows above its mods, folded away with **Take configs from this list** on its header; open it for the rest:
 
 - **Take configs from this list** turns them on or off. Turning it off asks whether to keep the settings or put your originals back.
 - By default each mod's configs are merged into yours: only the settings the list changed from the mod's defaults are set. Your keybinds, colours and other settings stay, and so does any setting you've changed yourself since the list set it (**Use the list's** takes the list's value). Each mod has two ticks, under **Merge changes** and **Replace file**. Untick one to free the other; replacing makes that mod's files match the list's.

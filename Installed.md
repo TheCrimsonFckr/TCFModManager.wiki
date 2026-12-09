@@ -75,7 +75,9 @@ Pin the sections you use most and they sit in a row under the search bar as drop
 
 Disabled mods carry a red **DISABLED** tag, in every view.
 
-A mod's author is a link to their page, and the right-click menu has **More by** and **Follow** for them - see [Browse](Browse#authors). The menu can **Follow** the mod or addon itself too - see [Following mods](Browse#following-mods).
+A mod's author is a link to their page, and the right-click menu has **More by** and **Follow** for them - see [Browse](Browse#authors). The menu can **Follow mod** (or **Follow addon**) itself too, and a star at the right of the name shows it, beside a person icon for a mod by an author you follow - see [Following mods](Browse#following-mods).
+
+**Add to list** lists your own mod lists, ticked where the mod (or every selected mod) is already on one. Click a list to add it, locked to the version you have installed; click a ticked one to take it off. **New list...** makes a list with it on. The list goes up one revision, and the list you serve on the Server map is served again straight away.
 
 > [!NOTE]
 > Groups are yours to organise however you like - SPT never sees them. They do matter for one thing: disabling a whole group at once.
