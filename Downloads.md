@@ -14,6 +14,8 @@ While anything is downloading or installing, a bar along the bottom of the windo
 ## How an install actually runs
 The archive is downloaded and extracted into a hidden scratch folder inside your SPT install (`.tcfmm-work\`, swept of stale runs each time), then moved into place.
 
+When an archive holds more than one complete edition side by side (LiveRaid's `Single` and `Online`, say), you're asked which to install - the co-op one is ticked when Fika is installed, the solo one when it isn't - and updates and mod lists keep that edition until you **Change** it in the mod's update window.
+
 SPT's, BepInEx's and the game's own files are never replaced. When a mod replaces a file you put there yourself - a hand-installed mod's, say - the original is kept and goes back if the mod is removed. The result line says what was left as it was.
 
 When you're updating, the previous version is only removed **after** the new one has downloaded and extracted successfully - a failed or cancelled download can't leave you with neither. Once files start being placed, the operation runs to completion rather than tearing out a half-installed mod.
