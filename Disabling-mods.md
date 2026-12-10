@@ -16,7 +16,7 @@ A mod that shares its folder with other mods (see [Installed](Installed#mods-tha
 
 Disabled mods stay in the list with a red **DISABLED** tag, and the enabled or disabled filter pulls up either set on its own.
 
-**You get a warning before you break something.** If disabling a mod would take away something another mod depends on - or if you enable a mod whose own dependencies are still switched off - the app lists what's affected and offers to carry those along. Dependencies are read from the mods themselves, so this works offline and covers mods you installed by hand that were never matched to a listing here.
+**You get a warning before you break something.** If disabling a mod would take away something another mod depends on - or if you enable a mod whose own dependencies are still switched off - the app lists what's affected and offers to carry those along. Dependencies are read from the mods themselves, so this works offline and covers mods you installed by hand that were never matched to a listing here. For mods this app installed, the dependencies listed on their sp-mod page count too - plenty of authors only list them there - and **Play** warns when a mod's listed dependency is turned off.
 
 **Your profiles are checked first.** When a profile holds items, traders or skills from a mod you're disabling, the question names it and offers to clean it once the mod is off - see [Installed](Installed#profiles-are-checked-before-mods-go).
 
