@@ -1,6 +1,6 @@
 The whole sp-mod catalog, fetched once and cached to disk so it opens instantly next time.
 
-- **Search** by name and teaser, or by author with `@author`. Addons are searched too: a mod whose addon matches is listed with *Addon: CAG Scribbles!* on its card, and the matching addons are in an **Addons** bar above the results - collapsed until you open it, and turned off with the **Addon matches** switch. Click one for a small window with its versions and **Install**, or **Open** its mod. See [Addons](Addons#finding-an-addon)
+- **Search** by name and teaser, or by author with `@author`. Addons are searched too: each has its own card, and a mod whose addon matches is listed with *Addon: CAG Scribbles!* on its card. **Show only** starts with **Mods and addons**, **Mods only** and **Addons only**. See [Addons](Addons#addon-cards)
 - **Filter** by SPT release line, category, Fika compatibility, featured status, when a mod was published or last updated, authors you follow and mods you follow
 - **Sort** by newest, last updated, most downloaded, most favourited or most endorsed
 - **Filters and view options** - a panel down the left with **SPT version** (tick the release lines to show; none ticked shows them all), **Search in** (title and teaser, or title only), the **Show only** tick boxes (hiding ads and **mods you already have installed**, **By authors you follow**, **Ignored mods**, among others), category, featured, **Published** and **Updated** (any time, the last 7, 30 or 90 days, the last year, or your own dates), **Sort by** and page size (up to 64 a page, or **Endless** - no pages, more cards load as you scroll down), each a section you open like a group - all closed when the panel opens - plus **Save as default** and **Clear filters**. The button is the filter icon beside the search box; hover it for its name and how many filters are narrowing the list. The panel opens level with the top of the cards, and its X or the button again closes it. Only search and **Refresh cache** stay in the row. **Clear filters** puts everything back to the app's own settings - your SPT line ticked, newest first - even when you've saved defaults for the page, and **Restore my defaults** puts back what you saved
@@ -19,7 +19,7 @@ Each card shows the download count, the endorsement count when the mod has any, 
 | Not installed | Available for your SPT version |
 | Nothing compatible | The mod exists, but has no release for your SPT version |
 
-Signed in to sp-mod, a card also has a 👍 button for endorsing and reacting to the mod - see [Signing in to sp-mod](Signing-in-to-sp-mod). Cards show how many have favourited a mod too.
+Signed in to sp-mod, a card also has a 👍 button for endorsing and reacting to the mod or addon - see [Signing in to sp-mod](Signing-in-to-sp-mod). Cards show how many have favourited a mod too.
 
 **Card layout**, in **Filters and view options**, picks which lines a card shows and in what order, its size, its width and its picture - small at the left, a banner across the top, or none. **Edit card layouts** there makes your own; see [Card layouts](Installed#card-layouts). Browse keeps its own layouts apart from Installed's.
 
