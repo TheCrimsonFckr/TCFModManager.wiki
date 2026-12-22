@@ -123,7 +123,7 @@ Nothing changes until you press the button and save. The **Needs attention** tog
 > Scope narrows a list a server served you, and on a dedicated headless your own lists too. Anywhere else **your own lists describe your own install and apply whole** - which matters if you host and play on the same machine, see below.
 
 ## If you run the server
-Publishing needs the Server Map mod on the server - see [Server map](Server-map). The steps here are the mod list half.
+Publish on the PC the server runs on, with its server shared - see [Share my server with other PCs?](Server-Map-hosting#share-my-server-with-other-pcs). The steps here are the mod list half.
 
 1. **Capture the list on the machine the server runs on**, so the server's own mods are in it and scoped `Server only` for you.
 2. **Prune it for the people receiving it.** Take the headless off anything it does not need; leave the players everything they do.
@@ -133,7 +133,7 @@ Publishing needs the Server Map mod on the server - see [Server map](Server-map)
 On the joining side, a served list is stored read-only and marked as coming from that server. **Refresh from server** (in **⋯**) asks for it again whether or not the revision has moved - for a copy you doubt - and names what came back. It installs nothing; applying is still a separate step.
 
 > [!NOTE]
-> The list you serve never touches the server's own mods. If you also play from the server's folder (the plays-here switch under **What this machine is** in Options), **Apply as a player** takes the list's player mods the way someone joining would - it sets aside nothing the list doesn't name.
+> The list you serve never touches the server's own mods. If you also play from the server's folder (the plays-here switch under **What this machine is** in Options), **Apply as a player** takes the list's player mods the way someone joining would - it sets aside nothing the list doesn't name. If the server shares its install with a headless and nobody plays there, the button is **Apply on this headless**: it switches off the mods only players need, installs or switches on what the server and the headless need, and leaves the rest alone.
 
 Want a list of the whole server box as well? Keep it as a second list of your own and apply it as usual - lists are cheap, a manifest rather than a copy of anything.
 
@@ -141,3 +141,19 @@ Want a list of the whole server box as well? Keep it as a second list of your ow
 Both can be active, and both sit under **Following**. Following a server does not cost you the personal list you were already following, and applying a list of your own will not sweep away what the server requires - the mods it asks for are spared.
 
 A list a server hands you **never disables a mod it doesn't name**, whatever its author chose. An operator writing a list is describing their install; applying that verbatim on your machine would set aside mods the server has never heard of and has no opinion about. A mod the list names and keeps off this machine is set aside, though - except a server-only mod on a player, which may be their own solo server.
+
+## Profiles and lists
+Give a profile a **playlist** - the mod list it is played with - and the app keeps the two together: handy when one install holds a heavily modded profile and a lighter one, or a profile for each server you play.
+
+- **Set it** on the Profile page: **Playlist**, under the profile picker - on the Play card, or on Profile stats when the Play card is off - lists your own lists (not one a server sends you), and **No playlist** clears it. Or pick **New profile with this playlist** in a list's **⋯** menu here: the list is applied first, then New profile opens on the Play card, and the profile it makes gets the list as its playlist. Under a list's name, *Playlist of …* names the profiles it belongs to.
+- **Play** a profile whose playlist isn't what's installed and the app asks *Apply {list} first?*, with how many mods it would turn on, turn off and download. **Apply and play** turns them on and off right there - stopping the server first and starting it again if it's running - and then plays. A list that needs downloads opens here on its preview instead, and Play carries on once you apply it. **Play anyway** plays as things are. Quick play and the desktop shortcut ask the same.
+- **Apply a list** here and the Play card switches to the profile you last played with it, else its first.
+- **Left alone while another list is in use.** A profile whose playlist is another list is never warned about, cleaned or offered put-back, and Diagnose doesn't flag it: its items belong to mods on its own playlist.
+- **The first time** you play a profile with no playlist while one of your lists is in use, and you have at least two, the app offers to make that list its playlist. **Play without a playlist** doesn't ask about that profile again; tick *Don't offer this for any other profile* to stop the offer altogether.
+
+Playlists are for profiles on this PC. The app offers to apply one first only when you play from the Play card: the headless's profile and games started from SPT's launcher aren't covered.
+
+**Players who connect** to your Server Map server see each profile's playlist, when your server is shared from the app: with **Play on the connected server** on, open the profile picker on the Profile page and it's under each profile that has one. Only you, on the server's PC, can change it. With **Hide other machines' profiles** on, they see it only for their own.
+
+> [!WARNING]
+> On SPT 4.0 and 4.1 up to 4.1.6, SPT's own clean-up in core.json (`removeModItemsFromProfile`, `removeInvalidTradersFromProfile`) runs over every profile each time the server starts, so starting the server with another list deletes a profile's items from mods that list doesn't have. Leave it off - the Play card warns while it's on. With it off, SPT only skips loading such a profile for that run and leaves the file as it was.
